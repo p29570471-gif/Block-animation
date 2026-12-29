@@ -1,0 +1,11 @@
+id = "moldura_bloco"
+name = "Moldura de Bloco"
+version = "1.0.0"
+description = "Uma moldura se encaixa no bloco que voce acabou de colocar."
+authors = ["Jogador"]
+api = "0.1"
+side = "client"
+capabilities = ["render", "input", "game-read"]
+experimental = ["render", "input"]
+minecraft = "26.3"
+license = "MIT"
